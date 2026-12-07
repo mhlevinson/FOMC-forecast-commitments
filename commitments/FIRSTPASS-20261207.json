@@ -1,0 +1,205 @@
+{
+ "title": "First pass versus final call - diagnostic disclosure",
+ "created_utc": "2026-12-07T09:48:04Z",
+ "status": "Diagnostic, unscored. Defined and published after the runs and before either question resolved (FOMC-2026-12 resolves 9 Dec 2026, FOMC-2027-01 on 27 Jan 2027). Never enters any score in this pilot.",
+ "definitions": {
+  "first_pass_average": "Plain average, rescaled to 100, of the independent forecast lines Deliberate wrote before it drafted its call. Percentages.",
+  "first_pass_hold_range": "Lowest and highest hold among those lines.",
+  "final_committed": "The forecast committed at the checkpoint (commitments/<ID>.json and <ID>-twin.json), as published in ledger/<ID>/.",
+  "first_pass_seal_sha256": "sha256 of a private salt followed by the first-pass files in sorted name order. The salt and files are kept privately and can be shown to a reviewer on request (design.md, decision 7)."
+ },
+ "runs": [
+  {
+   "run": "K1",
+   "question": "FOMC-2026-12",
+   "kind": "scored",
+   "first_pass_average": {
+    "cut50": 0.5,
+    "cut25": 1.2,
+    "hold": 29.3,
+    "hike25": 66.4,
+    "hike50": 2.7
+   },
+   "first_pass_hold_range": [
+    16.0,
+    36.5
+   ],
+   "final_committed": {
+    "cut50": 0.3,
+    "cut25": 0.7,
+    "hold": 42.2,
+    "hike25": 53.7,
+    "hike50": 3.1
+   },
+   "first_pass_seal_sha256": "24efdf0b230cc4d219eb8a0372aaf6018fe14ea10a81651e86af6e3da48632a1"
+  },
+  {
+   "run": "K1-twin",
+   "question": "FOMC-2026-12",
+   "kind": "twin",
+   "first_pass_average": {
+    "cut50": 0.5,
+    "cut25": 1.0,
+    "hold": 25.6,
+    "hike25": 70.3,
+    "hike50": 2.6
+   },
+   "first_pass_hold_range": [
+    13.3,
+    36.0
+   ],
+   "final_committed": {
+    "cut50": 0.4,
+    "cut25": 1.0,
+    "hold": 30.4,
+    "hike25": 64.8,
+    "hike50": 3.4
+   },
+   "first_pass_seal_sha256": "ed47e7732260243bf3aad67d770103a812b1173af9db21fc8d0cf790c98d9828"
+  },
+  {
+   "run": "K2",
+   "question": "FOMC-2026-12",
+   "kind": "scored",
+   "first_pass_average": {
+    "cut50": 0.5,
+    "cut25": 1.2,
+    "hold": 31.8,
+    "hike25": 64.5,
+    "hike50": 2.0
+   },
+   "first_pass_hold_range": [
+    24.0,
+    39.0
+   ],
+   "final_committed": {
+    "cut50": 0.9,
+    "cut25": 1.0,
+    "hold": 38.4,
+    "hike25": 57.5,
+    "hike50": 2.2
+   },
+   "first_pass_seal_sha256": "dce038f72e6da915e5495ad22a0da361cdd1356cd414b0b89d0771ae521c0aff"
+  },
+  {
+   "run": "K2-twin",
+   "question": "FOMC-2026-12",
+   "kind": "twin",
+   "first_pass_average": {
+    "cut50": 0.5,
+    "cut25": 1.0,
+    "hold": 25.7,
+    "hike25": 70.3,
+    "hike50": 2.4
+   },
+   "first_pass_hold_range": [
+    19.0,
+    33.0
+   ],
+   "final_committed": {
+    "cut50": 0.5,
+    "cut25": 1.2,
+    "hold": 33.5,
+    "hike25": 62.0,
+    "hike50": 2.8
+   },
+   "first_pass_seal_sha256": "4143bfcbedfd32252620d59a1f6e4633479adb117bc9a796629c208161a7a2ad"
+  },
+  {
+   "run": "K3",
+   "question": "FOMC-2026-12",
+   "kind": "scored",
+   "first_pass_average": {
+    "cut50": 0.5,
+    "cut25": 1.3,
+    "hold": 21.2,
+    "hike25": 68.2,
+    "hike50": 8.8
+   },
+   "first_pass_hold_range": [
+    16.0,
+    28.0
+   ],
+   "final_committed": {
+    "cut50": 0.5,
+    "cut25": 1.5,
+    "hold": 36.0,
+    "hike25": 54.0,
+    "hike50": 8.0
+   },
+   "first_pass_seal_sha256": "43c0426dcd214e7884851884ef7731bb689e47bab2aafc3d471fe55754052a84"
+  },
+  {
+   "run": "K3-twin",
+   "question": "FOMC-2026-12",
+   "kind": "twin",
+   "first_pass_average": {
+    "cut50": 0.5,
+    "cut25": 1.0,
+    "hold": 31.6,
+    "hike25": 64.7,
+    "hike50": 2.2
+   },
+   "first_pass_hold_range": [
+    23.3,
+    39.5
+   ],
+   "final_committed": {
+    "cut50": 0.6,
+    "cut25": 1.2,
+    "hold": 45.7,
+    "hike25": 49.6,
+    "hike50": 2.9
+   },
+   "first_pass_seal_sha256": "6fbf7a149ff8c400445e6b97de621a1b1ae9822a9f4698df28425725b6501ca4"
+  },
+  {
+   "run": "J1",
+   "question": "FOMC-2027-01",
+   "kind": "scored",
+   "first_pass_average": {
+    "cut50": 0.7,
+    "cut25": 2.8,
+    "hold": 74.1,
+    "hike25": 21.3,
+    "hike50": 1.1
+   },
+   "first_pass_hold_range": [
+    66.0,
+    78.0
+   ],
+   "final_committed": {
+    "cut50": 0.6,
+    "cut25": 3.0,
+    "hold": 77.3,
+    "hike25": 17.8,
+    "hike50": 1.3
+   },
+   "first_pass_seal_sha256": "54e862080d6708b229f2b901ed5755ce2be859c744ca49357acbb0fa7580cd85"
+  },
+  {
+   "run": "J1-twin",
+   "question": "FOMC-2027-01",
+   "kind": "twin",
+   "first_pass_average": {
+    "cut50": 0.7,
+    "cut25": 2.4,
+    "hold": 73.0,
+    "hike25": 22.6,
+    "hike50": 1.3
+   },
+   "first_pass_hold_range": [
+    66.3,
+    79.5
+   ],
+   "final_committed": {
+    "cut50": 1.2,
+    "cut25": 3.3,
+    "hold": 72.3,
+    "hike25": 21.4,
+    "hike50": 1.8
+   },
+   "first_pass_seal_sha256": "38cbdd0a57da5fc655c76b7ab05efbee7c07abe1c1e79a9a7b0b32fa758bfb82"
+  }
+ ]
+}
