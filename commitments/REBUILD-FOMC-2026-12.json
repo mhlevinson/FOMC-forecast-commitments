@@ -1,0 +1,9 @@
+{
+  "checkpoint": "REBUILD-FOMC-2026-12",
+  "file": "protocol-rebuild/REBUILD-FOMC-2026-12.md",
+  "file_sha256": "d8500ad6bf3c0d43b9ef278c20b2453ef6b99ddfdcb137bdcd450894a32ee8a4",
+  "git_blob": "799347a34dcd0571ffa6a563707678d752f0c204",
+  "main_repo_commit": "b16ecef717f3b31c72e4d1502ad05d4510646a14",
+  "created_utc": "2026-12-09T10:17:24Z",
+  "note": "Rebuild and resolution prompt (design rule S12), written before the 9 Dec 2026 FOMC statement; late against the build checklist, disclosed."
+}
